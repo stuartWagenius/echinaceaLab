@@ -20,6 +20,9 @@ For more information, visit the Echinacea Project website: http://echinaceaProje
 
 ## NEWS
 
+2026-12-08
+Small updates made to hh.2019.rda and hh.2021.rda
+
 2026-11-12
 Small update made to hh.2025.rda
 
